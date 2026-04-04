@@ -20,7 +20,7 @@ RUN set -eux; \
     if [ "$APK_UPGRADE" = "true" ]; then \
         apk update && apk --no-cache upgrade; \
     fi; \
-    apk add --no-cache lftp openssh-client
+    apk add --no-cache lftp openssh-client sshpass
 
 
 # Write image version for runtime inspection
